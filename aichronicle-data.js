@@ -1,18 +1,18 @@
 // ================================================
 // THE AI CHRONICLE - Knowledge Graph Data
 // Auto-generated and updated daily via GitHub Actions
-// Last updated: 2026-12-12
+// Last updated: 2026-12-13
 // ================================================
 
 const AIChronicleData = {
     "metadata": {
-        "lastUpdated": "2026-12-12T21:33:39.132334Z",
-        "totalArticles": 95,
-        "totalNodes": 112,
-        "totalEdges": 92,
+        "lastUpdated": "2026-12-13T20:54:38.127477Z",
+        "totalArticles": 84,
+        "totalNodes": 101,
+        "totalEdges": 80,
         "dateRange": {
             "start": "2026-12-07",
-            "end": "2026-12-12"
+            "end": "2026-12-13"
         }
     },
     "nodes": [
@@ -297,303 +297,213 @@ const AIChronicleData = {
             "trendingScore": 50
         },
         {
-            "id": "article-ea16550c",
+            "id": "article-87a29be6",
             "type": "article",
-            "title": "Against Trolling (2016)",
+            "title": "Point-and-click hacking is here: what free AI tools can and can't do",
             "summary": "",
-            "url": "https://www.betonit.ai/p/a_puritanical_vhtml",
+            "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-449e0d3d",
+            "id": "article-946fd033",
             "type": "article",
-            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "title": "Running local models to triage Kubernetes incidents on air-gapped clusters",
             "summary": "",
-            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+            "url": "https://opsllama.ai/news/running-opsllama-with-no-internet-access/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-4d4cc821",
+            "id": "article-77ad1b6d",
             "type": "article",
-            "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+            "title": "'Almost all important scientific discoveries to involve AI':Anthropic co-founder",
             "summary": "",
-            "url": "https://100toolkit.com/blog/uvb-76/",
+            "url": "https://www.nature.com/articles/d41586-026-04061-4",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-317fcc9b",
+            "id": "article-73cf4d57",
             "type": "article",
-            "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+            "title": "I built 2 AI symbients. They call me their 'flesh ambassador.'",
             "summary": "",
-            "url": "https://news.ycombinator.com/item?id=50869595",
+            "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-9343137e",
+            "id": "article-aed9de7e",
             "type": "article",
-            "title": "Bipartisan Legislation to Stop Cybercriminals from Using OS AI Hacking Tools",
+            "title": "Claude users' biggest request is AI safety",
             "summary": "",
-            "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-5bd83113",
+            "id": "article-904ad7eb",
             "type": "article",
-            "title": "OpenAI reportedly sees major revenue slowdown",
+            "title": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
             "summary": "",
-            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+            "url": "https://arxiv.org/abs/2609.05364",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-f5d7045a",
+            "id": "article-2d1f6bba",
             "type": "article",
-            "title": "AI's newly minted millionaires want $20M starter homes close to the office",
+            "title": "Battleship Island: What Hashima Tells Us About the AI Credit Boom",
             "summary": "",
-            "url": "https://nypost.com/2026/12/11/real-estate/ais-newest-millionaires-hunting-for-20m-starter-pads/",
+            "url": "https://ehwazwaves.substack.com/p/battleship-island-what-hashima-tells",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-7ef95af6",
+            "id": "article-b7cf78aa",
             "type": "article",
-            "title": "Duolingo is facing a lawsuit from investors who say AI made the app worse",
+            "title": "Show HN: Mythra \u2013 AI Production Studio",
             "summary": "",
-            "url": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+            "url": "https://github.com/Subsidy2032/Mythra",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-ce7720b4",
+            "id": "article-60d7f63c",
             "type": "article",
-            "title": "Paintings, Creative Destruction and Generative AI",
+            "title": "AI is writing the equivalent of the public internet every 15 days",
             "summary": "",
-            "url": "https://www.datagubbe.se/aisludge/",
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
+            "trendingScore": 65
+        },
+        {
+            "id": "article-80eb4522",
+            "type": "article",
+            "title": "Show HN: AI-Orchestrator",
+            "summary": "",
+            "url": "https://github.com/cilesizemre/ai-orchestrator",
+            "source": "hackernews",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-ef4be489",
+            "id": "article-f06e1ff2",
             "type": "article",
-            "title": "The Power of Bees: The Air Is Electric",
+            "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
             "summary": "",
-            "url": "https://blue-continuum.com/the-shocking-power-of-bees",
+            "url": "https://www.air.security/blog-posts/ai-hulud",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
+            "trendingScore": 56
+        },
+        {
+            "id": "article-c25833e5",
+            "type": "article",
+            "title": "New York Is Using AI to Clean Up 'Policy Sludge'",
+            "summary": "",
+            "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+            "source": "hackernews",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-5f3f7695",
+            "id": "article-983d670b",
             "type": "article",
-            "title": "Hackers attacked unemployment websites across US with the help of AI",
+            "title": "The AI Avalanche Continues to Sweep over Math",
             "summary": "",
-            "url": "https://mashable.com/tech/unemployment-benefits-hack-what-to-know",
+            "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-ec10b925",
+            "id": "article-45ae0d33",
             "type": "article",
-            "title": "Character.ai may have chat data from over 100M young users, watchdog says",
+            "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
             "summary": "",
-            "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+            "url": "https://arxiv.org/abs/2612.06455",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-0d0807ac",
+            "id": "article-8912af98",
             "type": "article",
-            "title": "'Stop being obsessed' with the two AI Superpowers",
+            "title": "Ask HN: How do you use LLMs to write code without losing your mental model?",
             "summary": "",
-            "url": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+            "url": "https://news.ycombinator.com/item?id=50879366",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-b0cd267c",
+            "id": "article-2605b3fe",
             "type": "article",
-            "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+            "title": "Quixotic \u2013 Local LLM's in Java",
             "summary": "",
-            "url": "https://www.wsj.com/podcasts/the-journal/blue-goo-and-the-mystery-of-the-failing-airplanes/7fcc3baf-d5de-486a-afc1-909941d26a0b",
+            "url": "https://github.com/qxoticai/qxotic",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-2e14cf74",
+            "id": "article-569885ee",
             "type": "article",
-            "title": "Anorak: A Gitea fork where AI agents work right inside your Git repos",
+            "title": "LLM Architecture Evolution from 2018 \u2013 26",
             "summary": "",
-            "url": "https://anorak.sh",
+            "url": "https://hitl.systems/articles/llm-architecture-evolution/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-36c1146b",
+            "id": "article-0b31cdf1",
             "type": "article",
-            "title": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue",
+            "title": "What should Rust do about AI reimplementations?",
             "summary": "",
-            "url": "https://tech.slashdot.org/story/26/12/12/0554208/since-ai-first-promise-duolingo-stock-plummets-68-investors-sue",
+            "url": "https://jyn.dev/rust-llms-and-open-source-funding/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-b8c47ff5",
+            "id": "article-01867875",
             "type": "article",
-            "title": "A small business view on AI regulation \u2013 open letter",
+            "title": "Open data: 2,365 blind marks six LLMs gave each other's answers (CC BY 4.0)",
             "summary": "",
-            "url": "https://andrewjneumann.com/thinking/open-letter-ai/",
+            "url": "https://cheyx.net/data/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-978e87ee",
+            "id": "article-21b7ec2a",
             "type": "article",
-            "title": "Exploration of LLMs, EEG and behavioral data to support attention and sleep",
+            "title": "Show HN: OXIL \u2013 Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
             "summary": "",
-            "url": "https://arxiv.org/abs/2408.07822",
+            "url": "https://github.com/zach0028/oxil",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
-            "id": "article-312cee85",
+            "id": "article-58afc8bd",
             "type": "article",
-            "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+            "title": "Show HN: Doom \u2013 4-point affine-square key recovery and Mobius torus OPRF repair",
             "summary": "",
-            "url": "https://www.educatum.com/tools/llm-vram-calculator/",
+            "url": "https://github.com/ZortexHQ/doom-repair-proof",
             "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-d607c77d",
-            "type": "article",
-            "title": "LLMs on Urbit",
-            "summary": "",
-            "url": "https://urbit.org/blog/llms-on-urbit",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-5d1ab71e",
-            "type": "article",
-            "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
-            "summary": "",
-            "url": "https://arxiv.org/abs/2404.14461",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-f62c239a",
-            "type": "article",
-            "title": "Five Questions for Putting an LLM in Production",
-            "summary": "",
-            "url": "https://rex.mindmeld360.com/blog/five-questions-llm-in-production",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-9727fca0",
-            "type": "article",
-            "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
-            "summary": "",
-            "url": "https://www.jmir.org/2025/1/e76048",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-23a28cee",
-            "type": "article",
-            "title": "LLM Customization and Fine-Tuning",
-            "summary": "",
-            "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-96945d2a",
-            "type": "article",
-            "title": "Daily Use of AI for Work Is Limited, OECD Survey Finds",
-            "summary": "",
-            "url": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-1a5659cd",
-            "type": "article",
-            "title": "Show HN: Turbo.cpp \u2013 LLM inference in C++20 with hand-written AVX2 kernels",
-            "summary": "",
-            "url": "https://github.com/rithvik-708/turbo.cpp",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-75c5afa4",
-            "type": "article",
-            "title": "Generations of LLM context compaction: early file refs dropped to 0%",
-            "summary": "",
-            "url": "https://github.com/UTA-33/compaction-checkpoint",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-65cae80c",
-            "type": "article",
-            "title": "Ask HN: How do you even read through the plan generated by LLMs?",
-            "summary": "",
-            "url": "https://news.ycombinator.com/item?id=50866437",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-d7b786e3",
-            "type": "article",
-            "title": "Show HN: Private email drafting aid that runs a language model in your browser",
-            "summary": "",
-            "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-6afc0365",
-            "type": "article",
-            "title": "Njiwa Mail \u2013 self-hosted transactional email",
-            "summary": "",
-            "url": "https://github.com/dadyutenga/Njiwa-Mail",
-            "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
@@ -624,6 +534,16 @@ const AIChronicleData = {
             "url": "https://fantastic-ml.com/",
             "source": "hackernews",
             "date": "2026-12-07",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-5d039b96",
+            "type": "article",
+            "title": "Show HN: OpenNN \u2013 a C++ neural network library benchmarked against PyTorch",
+            "summary": "",
+            "url": "https://github.com/Artelnics/opennn",
+            "source": "hackernews",
+            "date": "2026-12-13",
             "trendingScore": 50
         },
         {
@@ -707,114 +627,114 @@ const AIChronicleData = {
             "trendingScore": 50
         },
         {
-            "id": "article-5060b921",
+            "id": "article-8d3d4990",
             "type": "article",
-            "title": "Claude Ultra Plan now only 10x Pro",
+            "title": "Show HN: Myrel \u2013 One Workspace for Claude Code, Codex and Other Coding CLIs",
             "summary": "",
-            "url": "https://claude.com/pricing",
+            "url": "https://github.com/Fibteq-Inc/Myrel",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-25175099",
+            "type": "article",
+            "title": "Nine months undercover: it fooled techs and scanners, Claude caught it in hours",
+            "summary": "",
+            "url": "https://github.com/TheSyndicateVC/computer-hack-and-protection",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-f526e098",
+            "type": "article",
+            "title": "Show HN: Pointy \u2013 Point at anything on your Mac and ask your GPT or Claude",
+            "summary": "",
+            "url": "https://trypointy.online",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-b9964e96",
+            "type": "article",
+            "title": "Ask HN: Has anyone written a complex software system with Claude?",
+            "summary": "",
+            "url": "https://news.ycombinator.com/item?id=50876719",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 53
+        },
+        {
+            "id": "article-57aaba30",
+            "type": "article",
+            "title": "Anthropic's Claude Flags Synagogue Massacre Threat, Leading to Texas Arrest",
+            "summary": "",
+            "url": "https://epyhia.com/anthropic-s-claude-flags-synagogue-massacre-threat-leading-to-texas",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-7af4f21b",
+            "type": "article",
+            "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+            "summary": "",
+            "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-bee0bc6b",
+            "type": "article",
+            "title": "Claude Projects and Duet: An open letter from a non-developer's perspective",
+            "summary": "",
+            "url": "https://gist.github.com/dr-km/651240f5749e3c28337820f5e59c81a6",
+            "source": "hackernews",
+            "date": "2026-12-13",
+            "trendingScore": 50
+        },
+        {
+            "id": "article-c85d945e",
+            "type": "article",
+            "title": "When should Claude Code compact?",
+            "summary": "",
+            "url": "https://github.com/max-sixty/sparkjoy/blob/main/docs/when-to-compact.md",
             "source": "hackernews",
             "date": "2026-12-12",
             "trendingScore": 50
         },
         {
-            "id": "article-b7cf57cf",
+            "id": "article-0d1aecc6",
             "type": "article",
-            "title": "Language 469, a 25 years old mystery from MMORPG Tibia is solved with Claude",
+            "title": "I'm ten years old and made this cool game with Claude Code",
             "summary": "",
-            "url": "https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i/the_469_library_is_likely_meaningless_copypaste/",
+            "url": "https://redline-valley.onrender.com/",
             "source": "hackernews",
             "date": "2026-12-12",
             "trendingScore": 50
         },
         {
-            "id": "article-b67f874c",
+            "id": "article-078e1ecd",
             "type": "article",
-            "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+            "title": "Claude creator says he consults his horse on important decisions",
             "summary": "",
-            "url": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
+            "url": "https://zamin.uz/en/world/229591-claude-creator-says-he-consults-his-horse-on-important-decisions.html",
             "source": "hackernews",
             "date": "2026-12-12",
             "trendingScore": 50
         },
         {
-            "id": "article-75ba9c88",
+            "id": "article-1b0c74f5",
             "type": "article",
-            "title": "Claude and the Chamber of Secrets",
+            "title": "Google launches Gemini minis, assistants like Dots and Muse to help with work",
             "summary": "",
-            "url": "https://ninotn.com/15-claude-and-the-chamber-of-secrets/",
+            "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
             "source": "hackernews",
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "trendingScore": 50
-        },
-        {
-            "id": "article-6a8a8ef0",
-            "type": "article",
-            "title": "Dario Amodei: I don't think we should train Claude to take away people's agency",
-            "summary": "",
-            "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-76b65e56",
-            "type": "article",
-            "title": "Show HN: Wrapped for Claude \u2013 a local-first year in review for Claude Code",
-            "summary": "",
-            "url": "https://github.com/DogukanK/wrapped-for-claude",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-82fb6917",
-            "type": "article",
-            "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
-            "summary": "",
-            "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-4bf3eb91",
-            "type": "article",
-            "title": "Roman Yampolskiy Interviewed by Claude [video]",
-            "summary": "",
-            "url": "https://www.youtube.com/watch?v=QJu1oiOAlzw",
-            "source": "hackernews",
-            "date": "2026-12-12",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-b9f27698",
-            "type": "article",
-            "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-            "summary": "",
-            "url": "https://news.ycombinator.com/item?id=50859956",
-            "source": "hackernews",
-            "date": "2026-12-11",
-            "trendingScore": 56
-        },
-        {
-            "id": "article-f65e94ed",
-            "type": "article",
-            "title": "Building the FFmpeg for AI-generated media",
-            "summary": "",
-            "url": "https://news.ycombinator.com/item?id=50859500",
-            "source": "hackernews",
-            "date": "2026-12-11",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-650d55af",
-            "type": "article",
-            "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-            "summary": "",
-            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-            "source": "hackernews",
-            "date": "2026-12-11",
-            "trendingScore": 99
         },
         {
             "id": "article-cbb3519a",
@@ -937,36 +857,6 @@ const AIChronicleData = {
             "trendingScore": 50
         },
         {
-            "id": "article-1b0c74f5",
-            "type": "article",
-            "title": "Google launches Gemini minis, cute assistants like Dots and Muse",
-            "summary": "",
-            "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-            "source": "hackernews",
-            "date": "2026-12-09",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-6f891c32",
-            "type": "article",
-            "title": "Gemini Decision 1 vs. Jev on chatbot routing messages",
-            "summary": "",
-            "url": "https://chatfrom.io/blog/gemini-decision-1-vs-jev-chatbot-intent-routing",
-            "source": "hackernews",
-            "date": "2026-12-09",
-            "trendingScore": 50
-        },
-        {
-            "id": "article-3f1a095e",
-            "type": "article",
-            "title": "Salesforce and Google Announce Geminiforce",
-            "summary": "",
-            "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/?bc=HL",
-            "source": "hackernews",
-            "date": "2026-12-09",
-            "trendingScore": 50
-        },
-        {
             "id": "topic-reinforcement-learning",
             "type": "topic",
             "title": "Reinforcement Learning",
@@ -978,35 +868,35 @@ const AIChronicleData = {
             "type": "topic",
             "title": "AI Agents",
             "summary": "Autonomous AI systems that can plan, use tools, and take actions to accomplish goals.",
-            "connectionCount": 8
+            "connectionCount": 9
         },
         {
             "id": "topic-nlp",
             "type": "topic",
             "title": "NLP",
             "summary": "Natural Language Processing: AI techniques for understanding and generating human language.",
-            "connectionCount": 7
+            "connectionCount": 4
         },
         {
             "id": "topic-computer-vision",
             "type": "topic",
             "title": "Computer Vision",
             "summary": "AI systems for understanding and processing visual information from images and video.",
-            "connectionCount": 4
+            "connectionCount": 3
         },
         {
             "id": "topic-large-language-models",
             "type": "topic",
             "title": "Large Language Models",
             "summary": "Foundation models trained on massive text corpora that can generate and understand natural language.",
-            "connectionCount": 15
+            "connectionCount": 10
         },
         {
             "id": "topic-fine-tuning",
             "type": "topic",
             "title": "Fine-tuning",
             "summary": "Adapting pre-trained models to specific tasks or domains.",
-            "connectionCount": 4
+            "connectionCount": 1
         },
         {
             "id": "topic-ai-safety",
@@ -1020,7 +910,7 @@ const AIChronicleData = {
             "type": "organization",
             "title": "Google",
             "summary": "Google - AI research and development.",
-            "connectionCount": 12
+            "connectionCount": 11
         },
         {
             "id": "org-hugging-face",
@@ -1048,14 +938,7 @@ const AIChronicleData = {
             "type": "organization",
             "title": "OpenAI",
             "summary": "OpenAI - AI research and development.",
-            "connectionCount": 3
-        },
-        {
-            "id": "org-aws",
-            "type": "organization",
-            "title": "AWS",
-            "summary": "AWS - AI research and development.",
-            "connectionCount": 1
+            "connectionCount": 2
         },
         {
             "id": "org-anthropic",
@@ -1065,25 +948,32 @@ const AIChronicleData = {
             "connectionCount": 2
         },
         {
+            "id": "org-meta",
+            "type": "organization",
+            "title": "Meta",
+            "summary": "Meta - AI research and development.",
+            "connectionCount": 1
+        },
+        {
+            "id": "org-apple",
+            "type": "organization",
+            "title": "Apple",
+            "summary": "Apple - AI research and development.",
+            "connectionCount": 1
+        },
+        {
             "id": "model-gemini",
             "type": "model",
             "title": "Gemini",
             "summary": "Gemini AI model.",
-            "connectionCount": 16
-        },
-        {
-            "id": "model-chatgpt",
-            "type": "model",
-            "title": "ChatGPT",
-            "summary": "ChatGPT AI model.",
-            "connectionCount": 1
+            "connectionCount": 14
         },
         {
             "id": "model-claude",
             "type": "model",
             "title": "Claude",
             "summary": "Claude AI model.",
-            "connectionCount": 8
+            "connectionCount": 11
         }
     ],
     "edges": [
@@ -1223,124 +1113,74 @@ const AIChronicleData = {
             "relationship": "MENTIONS"
         },
         {
-            "source": "article-449e0d3d",
-            "target": "topic-ai-agents",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-317fcc9b",
-            "target": "model-chatgpt",
+            "source": "article-77ad1b6d",
+            "target": "org-anthropic",
             "relationship": "MENTIONS"
         },
         {
-            "source": "article-5bd83113",
-            "target": "org-openai",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-7ef95af6",
-            "target": "org-aws",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-ce7720b4",
-            "target": "topic-nlp",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-2e14cf74",
-            "target": "topic-ai-agents",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-978e87ee",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-978e87ee",
-            "target": "topic-fine-tuning",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-312cee85",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-d607c77d",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-5d1ab71e",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-5d1ab71e",
+            "source": "article-aed9de7e",
             "target": "topic-ai-safety",
             "relationship": "COVERS"
         },
         {
-            "source": "article-f62c239a",
-            "target": "topic-large-language-models",
+            "source": "article-aed9de7e",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-f06e1ff2",
+            "target": "topic-ai-agents",
             "relationship": "COVERS"
         },
         {
-            "source": "article-9727fca0",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-9727fca0",
-            "target": "topic-fine-tuning",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-23a28cee",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-23a28cee",
-            "target": "topic-fine-tuning",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-1a5659cd",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-75c5afa4",
-            "target": "topic-large-language-models",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-75c5afa4",
-            "target": "topic-nlp",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-75c5afa4",
+            "source": "article-c25833e5",
             "target": "topic-reinforcement-learning",
             "relationship": "COVERS"
         },
         {
-            "source": "article-65cae80c",
+            "source": "article-45ae0d33",
             "target": "topic-large-language-models",
             "relationship": "COVERS"
         },
         {
-            "source": "article-65cae80c",
-            "target": "topic-nlp",
+            "source": "article-45ae0d33",
+            "target": "topic-ai-agents",
             "relationship": "COVERS"
         },
         {
-            "source": "article-d7b786e3",
+            "source": "article-8912af98",
             "target": "topic-large-language-models",
             "relationship": "COVERS"
+        },
+        {
+            "source": "article-2605b3fe",
+            "target": "topic-large-language-models",
+            "relationship": "COVERS"
+        },
+        {
+            "source": "article-569885ee",
+            "target": "topic-large-language-models",
+            "relationship": "COVERS"
+        },
+        {
+            "source": "article-01867875",
+            "target": "topic-large-language-models",
+            "relationship": "COVERS"
+        },
+        {
+            "source": "article-21b7ec2a",
+            "target": "topic-large-language-models",
+            "relationship": "COVERS"
+        },
+        {
+            "source": "article-21b7ec2a",
+            "target": "org-meta",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-21b7ec2a",
+            "target": "org-apple",
+            "relationship": "MENTIONS"
         },
         {
             "source": "article-287db30c",
@@ -1373,63 +1213,78 @@ const AIChronicleData = {
             "relationship": "COVERS"
         },
         {
-            "source": "article-5060b921",
+            "source": "article-8d3d4990",
             "target": "model-claude",
             "relationship": "MENTIONS"
         },
         {
-            "source": "article-b7cf57cf",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-b67f874c",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-75ba9c88",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-6a8a8ef0",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-76b65e56",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-82fb6917",
-            "target": "org-anthropic",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-4bf3eb91",
-            "target": "topic-computer-vision",
-            "relationship": "COVERS"
-        },
-        {
-            "source": "article-4bf3eb91",
-            "target": "model-claude",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-b9f27698",
-            "target": "org-anthropic",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-f65e94ed",
+            "source": "article-25175099",
             "target": "topic-nlp",
             "relationship": "COVERS"
         },
         {
-            "source": "article-650d55af",
+            "source": "article-25175099",
             "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-f526e098",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-b9964e96",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-57aaba30",
+            "target": "org-anthropic",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-57aaba30",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-7af4f21b",
+            "target": "topic-ai-agents",
+            "relationship": "COVERS"
+        },
+        {
+            "source": "article-7af4f21b",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-bee0bc6b",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-c85d945e",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-0d1aecc6",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-078e1ecd",
+            "target": "model-claude",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-1b0c74f5",
+            "target": "org-google",
+            "relationship": "MENTIONS"
+        },
+        {
+            "source": "article-1b0c74f5",
+            "target": "model-gemini",
             "relationship": "MENTIONS"
         },
         {
@@ -1509,31 +1364,6 @@ const AIChronicleData = {
         },
         {
             "source": "article-19db3fbc",
-            "target": "model-gemini",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-1b0c74f5",
-            "target": "org-google",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-1b0c74f5",
-            "target": "model-gemini",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-6f891c32",
-            "target": "model-gemini",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-3f1a095e",
-            "target": "org-google",
-            "relationship": "MENTIONS"
-        },
-        {
-            "source": "article-3f1a095e",
             "target": "model-gemini",
             "relationship": "MENTIONS"
         },
