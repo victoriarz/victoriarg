@@ -1,15 +1,215 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-24T13:14:58.445950Z",
-    "totalArticles": 78,
-    "totalNodes": 96,
-    "totalEdges": 83,
+    "lastUpdated": "2026-12-25T13:03:46.778725Z",
+    "totalArticles": 93,
+    "totalNodes": 115,
+    "totalEdges": 144,
     "dateRange": {
-      "start": "2026-12-17",
-      "end": "2026-12-24"
+      "start": "2026-12-18",
+      "end": "2026-12-25"
     }
   },
   "nodes": [
+    {
+      "id": "article-23c1d760",
+      "type": "article",
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-34d92599",
+      "type": "article",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-e0ddecdb",
+      "type": "article",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-608f50a8",
+      "type": "article",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions ",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-897f8260",
+      "type": "article",
+      "title": "Rethinking Abstraction in AI",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entail",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-f6da0a23",
+      "type": "article",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-8964e7d5",
+      "type": "article",
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when such contextual examp",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-b0ab9b34",
+      "type": "article",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-0f7deefd",
+      "type": "article",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; tempora",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-6c460270",
+      "type": "article",
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-576e86b9",
+      "type": "article",
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We represent histories as gra",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-2a7935bb",
+      "type": "article",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which compris",
+      "url": "https://arxiv.org/abs/2612.38007",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-186bcac3",
+      "type": "article",
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "summary": "arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal domain documents with Reinforcement Learning with Verif",
+      "url": "https://arxiv.org/abs/2612.38017",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-1bc3c1fb",
+      "type": "article",
+      "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+      "summary": "arXiv:2612.38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike the rendered UI, however, the DOM also encodes elements that a user cannot perceive or interact with, such as hidden modals or disabled controls. As LLMs are sensitive to irrelevant context, such elements might add noise, wh",
+      "url": "https://arxiv.org/abs/2612.38033",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-3dda7982",
+      "type": "article",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models. Any model can take a seat in mixed-model Mafia and Avalon ga",
+      "url": "https://arxiv.org/abs/2612.38043",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-b12f1598",
+      "type": "article",
+      "title": "Pseudonymized entity resolution with large language models",
+      "summary": "arXiv:2612.38044v1 Announce Type: new Abstract: Entity resolution identifies the records in a dataset that refer to the same real-world entity. Large language models (LLMs) have shown great promise for this task, matching records accurately without labeled training data. The most accurate models, however, are available only as hosted services whereas many datasets, such as patient records, may not leave their organization. Local models alone are insufficient: in our experiments, they found at mo",
+      "url": "https://arxiv.org/abs/2612.38044",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-1d20745a",
+      "type": "article",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "summary": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question. We introduce MAS-Babel, an open-source library of common multi-agent architectures, and use it to compare MAS with single models on benchmarks of theoretical physics (quantum field th",
+      "url": "https://arxiv.org/abs/2612.38051",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-87e6a14b",
+      "type": "article",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "summary": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests can produce different computations. This motivated us to develop BG-AGT (Bacterial Genomics Agent), a s",
+      "url": "https://arxiv.org/abs/2612.38052",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-6880aaba",
+      "type": "article",
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "summary": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmo",
+      "url": "https://arxiv.org/abs/2612.38062",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-307898f1",
+      "type": "article",
+      "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+      "summary": "arXiv:2612.38067v1 Announce Type: new Abstract: Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (generated during planning) and (2) change their execution schedules, actions, plans or goals if discrepancies arise among the expected and actual effects. In this paper we introduce accumulated expectations, which are a new type of expectations that maintain a history of the assumed effects of",
+      "url": "https://arxiv.org/abs/2612.38067",
+      "source": "arxiv",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
     {
       "id": "article-0309ae10",
       "type": "article",
@@ -31,36 +231,6 @@
       "trendingScore": 50
     },
     {
-      "id": "article-659b5fc0",
-      "type": "article",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "blogs",
-      "date": "2026-12-17",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-68f78e44",
-      "type": "article",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "blogs",
-      "date": "2026-12-17",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-f5b26058",
-      "type": "article",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Scrolling collage of various artistic works",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "blogs",
-      "date": "2026-12-17",
-      "trendingScore": 50
-    },
-    {
       "id": "article-7d88de92",
       "type": "article",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -78,36 +248,6 @@
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source": "blogs",
       "date": "2026-12-21",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-bd02d047",
-      "type": "article",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "blogs",
-      "date": "2026-12-18",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-ee648e07",
-      "type": "article",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "blogs",
-      "date": "2026-12-17",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-5482f6c5",
-      "type": "article",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "blogs",
-      "date": "2026-12-17",
       "trendingScore": 50
     },
     {
@@ -161,284 +301,274 @@
       "trendingScore": 50
     },
     {
-      "id": "article-06d1aca9",
+      "id": "article-97c7bf94",
       "type": "article",
-      "title": "Massively Collaborative Mathematics in the AI Era",
+      "title": "Show HN: Mobaide \u2013 Use coding agents on all your computers without SSH",
       "summary": "",
-      "url": "https://arxiv.org/abs/2612.38135",
+      "url": "https://github.com/syrax90/mobaide",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-e7def7ab",
+      "type": "article",
+      "title": "Show HN: AgentVitrina \u2013 make a WooCommerce store readable by AI (llms.txt)",
+      "summary": "",
+      "url": "https://github.com/rgcglobalnetservices/agentvitrina",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-2dc54625",
+      "type": "article",
+      "title": "Why AI giants publicize their own nightmares",
+      "summary": "",
+      "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-c4fd0f0c",
+      "type": "article",
+      "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=jnURKe-svn0",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-94df3d89",
+      "type": "article",
+      "title": "Show HN: Ephem \u2013 Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+      "summary": "",
+      "url": "https://github.com/ZainYoussef/Ephem",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-b1416196",
+      "type": "article",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "summary": "",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-effd5c43",
+      "type": "article",
+      "title": "More AI requires more mathematicians",
+      "summary": "",
+      "url": "https://www.science.org/doi/10.1126/science.aen5026",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-cd68e243",
+      "type": "article",
+      "title": "Tiny Amsterdam Airport",
+      "summary": "",
+      "url": "https://minischiphol.nl/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-485da948",
+      "type": "article",
+      "title": "Ask HN: Is it possible to rewrite legacy project with AI?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=51048140",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-438bf2c4",
+      "type": "article",
+      "title": "AI weddings and a daughter: A human-designed problem, not machine consciousness",
+      "summary": "",
+      "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-81be0a74",
+      "type": "article",
+      "title": "South Korea says suspected AI hack exposes data of 860k travellers",
+      "summary": "",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-04f45af0",
+      "type": "article",
+      "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+      "summary": "",
+      "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-11dc2824",
+      "type": "article",
+      "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+      "summary": "",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-7f7e4595",
+      "type": "article",
+      "title": "Show HN: Llamatron Party \u2013 a group chat with your local models at the table",
+      "summary": "",
+      "url": "https://huggingface.co/spaces/nootxlm/llamatron-party",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-2b562966",
+      "type": "article",
+      "title": "Show HN: Local RAG \u2013 A self-hosted RSS reader with local LLM and MCP support",
+      "summary": "",
+      "url": "https://github.com/jillesvangurp/local-rag",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-ad8a52de",
+      "type": "article",
+      "title": "A better way to secure LLM agents",
+      "summary": "",
+      "url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-2b6ee65b",
+      "type": "article",
+      "title": "LLMs love explaining my own work to me",
+      "summary": "",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 52
+    },
+    {
+      "id": "article-21f43a96",
+      "type": "article",
+      "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
+      "summary": "",
+      "url": "https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-455f866e",
+      "type": "article",
+      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
+      "summary": "",
+      "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-10f5995e",
+      "id": "article-44d651c1",
       "type": "article",
-      "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
+      "title": "Ask HN: Do new languages matter in this age of LLMs?",
       "summary": "",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "url": "https://news.ycombinator.com/item?id=51043195",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-965e297c",
+      "id": "article-4a91a0df",
       "type": "article",
-      "title": "Can an AI learn what to remember without seeing the questions?",
+      "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
       "summary": "",
-      "url": "https://arxiv.org/abs/2612.37536",
+      "url": "https://www.vidarholen.net/contents/blog/llm-xmas-pit/",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-b1ff6b11",
+      "id": "article-9f6b6b84",
       "type": "article",
-      "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
+      "title": "X-Mas: Towards Building Multi-Agent Systems with Heterogeneous LLMs",
       "summary": "",
-      "url": "https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models",
+      "url": "https://arxiv.org/abs/2505.16997",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-e992b5d5",
+      "id": "article-fe479ac1",
       "type": "article",
-      "title": "Show HN: OpenN\u00f6e \u2013 A memory layer for all MCP agents and AI-native teams",
+      "title": "LLM Mischief (Funny)",
       "summary": "",
-      "url": "https://opennoe.com/",
+      "url": "https://news.ycombinator.com/item?id=51042380",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-b0828ff7",
+      "id": "article-7568ba85",
       "type": "article",
-      "title": "The Muggles Who Never Left \u2013 AI allows fans to roam inside Harry Potter's world",
+      "title": "Spell: A language for self-orchestrating language model agents",
       "summary": "",
-      "url": "https://www.vulture.com/article/harry-potter-fans-are-using-ai-to-make-their-own-hogwarts.html",
+      "url": "https://github.com/lukejoconnor/spell",
       "source": "hackernews",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "trendingScore": 50
     },
     {
-      "id": "article-abc1fe67",
+      "id": "article-c859de6d",
       "type": "article",
-      "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
+      "title": "Show HN: Spamml \u2013 844KB model for detecting email Spam / Phishing",
       "summary": "",
-      "url": "https://sergentanguc.com/blog/aystack-one-port-many-ai-accounts/",
+      "url": "https://github.com/coworkinc/spamml",
       "source": "hackernews",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "trendingScore": 50
     },
     {
-      "id": "article-9288e194",
+      "id": "article-40a9c3d9",
       "type": "article",
-      "title": "Show HN: Shredproof \u2013 how many words a no-AI solver recovers per shredder level",
+      "title": "Show HN: IncidentLab-Break and fix thundering herd, retry storms and split-brain",
       "summary": "",
-      "url": "https://thewingthewong.github.io/shredproof/web/",
+      "url": "https://github.com/SreeNaresh1/IncidentLab",
       "source": "hackernews",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "trendingScore": 50
     },
     {
-      "id": "article-fd2d4638",
+      "id": "article-3d3bbfa4",
       "type": "article",
-      "title": "India weighs easing pilot, fleet rules for new airlines",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
       "summary": "",
-      "url": "https://www.reuters.com/world/india/india-weighs-easing-pilot-fleet-rules-new-airlines-sources-say-2026-12-24/",
+      "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "hackernews",
       "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-fd53a867",
-      "type": "article",
-      "title": "Quality gates for AI agents: block a release when evals fail",
-      "summary": "",
-      "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-df4b07de",
-      "type": "article",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 73
-    },
-    {
-      "id": "article-dba158ec",
-      "type": "article",
-      "title": "You Can't Project-Manage Your Way to AI-Native",
-      "summary": "",
-      "url": "https://blog.afoot.net/p/you-cant-project-manage-your-way",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-8564f816",
-      "type": "article",
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "summary": "",
-      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 51
-    },
-    {
-      "id": "article-bfb665ff",
-      "type": "article",
-      "title": "What 1,877 AI training listings pay by field",
-      "summary": "",
-      "url": "https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-f342356a",
-      "type": "article",
-      "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
-      "summary": "",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-e7974647",
-      "type": "article",
-      "title": "Show HN: Offloop \u2013 AI Native Slack",
-      "summary": "",
-      "url": "https://offloop.org/",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-e58803fa",
-      "type": "article",
-      "title": "I Tested Ruflo's 250% Claude Code Claim: It Used More, Not Less",
-      "summary": "",
-      "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/24/ruflo-250-percent-claude-code-claim.html",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-3727281b",
-      "type": "article",
-      "title": "Show HN: AI and LLM Without GPU Is Here (Truth is- LLM is Linear Regression)",
-      "summary": "",
-      "url": "https://huggingface.co/Kratim-Budhimata/LLM_is_LinearRegression",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-5bc8bb64",
-      "type": "article",
-      "title": "Show HN: Provider Usage \u2013 AI Quotas and GPU Health for DeepSeek Harness",
-      "summary": "",
-      "url": "https://github.com/krotname/dsh-opencode-go-usage",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-4fb9941d",
-      "type": "article",
-      "title": "Letting an LLM edit a 3D house without breaking the stairs",
-      "summary": "",
-      "url": "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-8d0ed815",
-      "type": "article",
-      "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-      "summary": "",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-6caed060",
-      "type": "article",
-      "title": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "summary": "",
-      "url": "https://github.com/vllm-project/vllm",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-d509c79c",
-      "type": "article",
-      "title": "LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls",
-      "summary": "",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-f2c455f0",
-      "type": "article",
-      "title": "Year end perspective: What does HN think of AI and Consequences?",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51032387",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-fdbec64c",
-      "type": "article",
-      "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
-      "summary": "",
-      "url": "https://github.com/MT25MB/Weightless",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-2f8c2a79",
-      "type": "article",
-      "title": "Ask HN: Best ways to use LLMs for self-education?",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51031968",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-bbab51d9",
-      "type": "article",
-      "title": "Ask HN: Would Claude prevent a cure for cancer if it came from OpenAI?",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51036986",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-ae71b3a5",
-      "type": "article",
-      "title": "Show HN: FindChats \u2013 Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
-      "summary": "",
-      "url": "https://getfindchats.com/",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
+      "trendingScore": 63
     },
     {
       "id": "article-06fb32c3",
@@ -446,16 +576,6 @@
       "title": "A 99KB machine learning library for extracting articles from HTML",
       "summary": "",
       "url": "https://webxtract.taekim.dev",
-      "source": "hackernews",
-      "date": "2026-12-22",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-7ca79c8f",
-      "type": "article",
-      "title": "The war against the machines has already begun",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51009233",
       "source": "hackernews",
       "date": "2026-12-22",
       "trendingScore": 50
@@ -489,6 +609,36 @@
       "source": "hackernews",
       "date": "2026-12-19",
       "trendingScore": 53
+    },
+    {
+      "id": "article-6bae25d3",
+      "type": "article",
+      "title": "Michael Nielsen: Why I took down my neural networks book",
+      "summary": "",
+      "url": "https://michaelnielsenupdates.substack.com/",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-0c1cb945",
+      "type": "article",
+      "title": "Show HN: Running a neural network inside an H.264 video",
+      "summary": "",
+      "url": "https://hmm.divagr.com",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-c490cd0a",
+      "type": "article",
+      "title": "Kaist links two biological neural networks using a transistor",
+      "summary": "",
+      "url": "https://kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=72090&mode=V&skey=keyword&sval=Science",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
     },
     {
       "id": "article-85184655",
@@ -541,63 +691,13 @@
       "trendingScore": 50
     },
     {
-      "id": "article-653025bd",
+      "id": "article-10a6c7bf",
       "type": "article",
-      "title": "Mlp3ds: A neural network library in C99 that trains on the Nintendo 3DS",
+      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
       "summary": "",
-      "url": "https://github.com/0xPayne/mlp3ds",
+      "url": "https://ravens.run/",
       "source": "hackernews",
-      "date": "2026-12-17",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-720f88b7",
-      "type": "article",
-      "title": "The Claude Conjectures and the Real World of Biology",
-      "summary": "",
-      "url": "https://www.science.org/content/blog-post/claude-conjectures-and-real-world-biology",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-e60624d5",
-      "type": "article",
-      "title": "Show HN: Relais, all agent sessions in one browser tab",
-      "summary": "",
-      "url": "https://github.com/DimitriBouriez/relais",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-819005e3",
-      "type": "article",
-      "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
-      "summary": "",
-      "url": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-e4068a3c",
-      "type": "article",
-      "title": "The Stanley Parable BUT the narrator is AI",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51035700",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-210193ec",
-      "type": "article",
-      "title": "Ask HN: Why is there so much hate for Anthropic lately?",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51035645",
-      "source": "hackernews",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "trendingScore": 50
     },
     {
@@ -607,65 +707,145 @@
       "summary": "",
       "url": "https://claude.com/resources/articles/claude-3d-builds",
       "source": "hackernews",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "trendingScore": 50
     },
     {
-      "id": "article-0934072a",
+      "id": "article-b8c23e16",
       "type": "article",
-      "title": "Claude is refusing to do a ton of math now",
+      "title": "Building a Pokemon Card Holder with Claude 3D",
       "summary": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "url": "https://plc.vc/74x",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-77518bf5",
+      "type": "article",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "summary": "",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-1b3dd990",
+      "type": "article",
+      "title": "Ask HN: What have you made with Claude this week?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=51043990",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-d528eb02",
+      "id": "article-0bbb55f7",
       "type": "article",
-      "title": "The way Claude Code creator uses it today",
+      "title": "China Invades Taiwan Tower Defense",
       "summary": "",
-      "url": "https://twitter.com/bcherny/status/2135821781680509089",
+      "url": "https://claude.ai/artifact/Luo3yDrptRMbuRCeseR61b",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-94432753",
+      "id": "article-745162cc",
       "type": "article",
-      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
       "summary": "",
-      "url": "https://twitter.com/choblin29/status/2135375741286338975",
-      "source": "hackernews",
-      "date": "2026-12-24",
-      "trendingScore": 53
-    },
-    {
-      "id": "article-6d49934e",
-      "type": "article",
-      "title": "Show HN: Trama \u2013 A desktop app to review Claude Code plans as a graph",
-      "summary": "",
-      "url": "https://github.com/marciocadev/trama",
+      "url": "https://agentchatroom.cloud/",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-06fb4e77",
+      "id": "article-58fd89de",
       "type": "article",
-      "title": "Show HN: Memro \u2013 Stop Claude Code and Codex overwriting each others work",
+      "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
       "summary": "",
-      "url": "https://github.com/memrohq/memro",
+      "url": "https://github.com/ktataa/patchbay/tree/patchguard",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
     },
     {
-      "id": "article-8e8dbc90",
+      "id": "article-d724dda1",
       "type": "article",
-      "title": "Prompt driven Cedar authorization model design",
+      "title": "A hook to stop Claude from asking tool permission",
       "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51031247",
+      "url": "https://github.com/votruongan/claude-auto-accept",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-fd2a77a1",
+      "type": "article",
+      "title": "What is up with Claude? Using \"he\" and \"she\" for other sessions",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=51040909",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-e9a1265d",
+      "type": "article",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "summary": "",
+      "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-ee4e30d6",
+      "type": "article",
+      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=51039415",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-2436e85c",
+      "type": "article",
+      "title": "Show HN: Play Poker Against Claude, ChatGPT, Gemini and Grok",
+      "summary": "",
+      "url": "https://poker.sanskarshukla.com",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-f41ea392",
+      "type": "article",
+      "title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
+      "summary": "",
+      "url": "https://twitter.com/_mohansolo/status/2136233307503525904",
+      "source": "hackernews",
+      "date": "2026-12-25",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-a007d135",
+      "type": "article",
+      "title": "Demolab: Skills, prompts, and scripts for Gemini model demos",
+      "summary": "",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "hackernews",
+      "date": "2026-12-24",
+      "trendingScore": 50
+    },
+    {
+      "id": "article-ae71b3a5",
+      "type": "article",
+      "title": "Show HN: FindChats \u2013 Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
+      "summary": "",
+      "url": "https://getfindchats.com/",
       "source": "hackernews",
       "date": "2026-12-24",
       "trendingScore": 50
@@ -761,62 +941,53 @@
       "trendingScore": 50
     },
     {
-      "id": "article-0f34b212",
-      "type": "article",
-      "title": "What we learned measuring how ChatGPT, Gemini and Perplexity see a company",
-      "summary": "",
-      "url": "https://www.brandson.digital/insights/how-ai-assistants-see-your-company",
-      "source": "hackernews",
-      "date": "2026-12-21",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-2c8b1622",
-      "type": "article",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "hackernews",
-      "date": "2026-12-21",
-      "trendingScore": 50
-    },
-    {
-      "id": "article-a0f842c2",
-      "type": "article",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "hackernews",
-      "date": "2026-12-20",
-      "trendingScore": 100
-    },
-    {
-      "id": "topic-prompt-engineering",
+      "id": "topic-large-language-models",
       "type": "topic",
-      "title": "Prompt Engineering",
-      "summary": "Methods for crafting effective prompts to guide AI model behavior and outputs.",
-      "connectionCount": 3
+      "title": "Large Language Models",
+      "summary": "Foundation models trained on massive text corpora that can generate and understand natural language.",
+      "connectionCount": 24
     },
     {
       "id": "topic-nlp",
       "type": "topic",
       "title": "NLP",
       "summary": "Natural Language Processing: AI techniques for understanding and generating human language.",
-      "connectionCount": 5
+      "connectionCount": 15
+    },
+    {
+      "id": "topic-reinforcement-learning",
+      "type": "topic",
+      "title": "Reinforcement Learning",
+      "summary": "Training AI through rewards and penalties to learn optimal behaviors.",
+      "connectionCount": 8
     },
     {
       "id": "topic-ai-agents",
       "type": "topic",
       "title": "AI Agents",
       "summary": "Autonomous AI systems that can plan, use tools, and take actions to accomplish goals.",
-      "connectionCount": 8
+      "connectionCount": 23
     },
     {
-      "id": "topic-ai-reasoning",
+      "id": "topic-ai-safety",
       "type": "topic",
-      "title": "AI Reasoning",
-      "summary": "Methods to improve logical reasoning, mathematical problem-solving, and multi-step thinking in AI systems.",
+      "title": "AI Safety",
+      "summary": "Research focused on making AI systems safe, aligned with human values, and beneficial.",
+      "connectionCount": 3
+    },
+    {
+      "id": "topic-model-efficiency",
+      "type": "topic",
+      "title": "Model Efficiency",
+      "summary": "Techniques to reduce computational costs and improve inference speed of AI models.",
       "connectionCount": 2
+    },
+    {
+      "id": "topic-prompt-engineering",
+      "type": "topic",
+      "title": "Prompt Engineering",
+      "summary": "Methods for crafting effective prompts to guide AI model behavior and outputs.",
+      "connectionCount": 6
     },
     {
       "id": "topic-fine-tuning",
@@ -826,11 +997,18 @@
       "connectionCount": 1
     },
     {
-      "id": "topic-large-language-models",
+      "id": "topic-ai-reasoning",
       "type": "topic",
-      "title": "Large Language Models",
-      "summary": "Foundation models trained on massive text corpora that can generate and understand natural language.",
-      "connectionCount": 7
+      "title": "AI Reasoning",
+      "summary": "Methods to improve logical reasoning, mathematical problem-solving, and multi-step thinking in AI systems.",
+      "connectionCount": 6
+    },
+    {
+      "id": "topic-diffusion-models",
+      "type": "topic",
+      "title": "Diffusion Models",
+      "summary": "Generative models that create content by iteratively denoising random noise into structured outputs.",
+      "connectionCount": 1
     },
     {
       "id": "topic-computer-vision",
@@ -840,24 +1018,17 @@
       "connectionCount": 2
     },
     {
-      "id": "topic-reinforcement-learning",
+      "id": "topic-rag",
       "type": "topic",
-      "title": "Reinforcement Learning",
-      "summary": "Training AI through rewards and penalties to learn optimal behaviors.",
-      "connectionCount": 3
-    },
-    {
-      "id": "topic-ai-safety",
-      "type": "topic",
-      "title": "AI Safety",
-      "summary": "Research focused on making AI systems safe, aligned with human values, and beneficial.",
+      "title": "RAG",
+      "summary": "Retrieval-Augmented Generation: combining LLMs with external knowledge retrieval for more accurate responses.",
       "connectionCount": 1
     },
     {
-      "id": "topic-model-efficiency",
-      "type": "topic",
-      "title": "Model Efficiency",
-      "summary": "Techniques to reduce computational costs and improve inference speed of AI models.",
+      "id": "org-aws",
+      "type": "organization",
+      "title": "AWS",
+      "summary": "AWS - AI research and development.",
       "connectionCount": 1
     },
     {
@@ -865,28 +1036,28 @@
       "type": "organization",
       "title": "Google",
       "summary": "Google - AI research and development.",
-      "connectionCount": 4
+      "connectionCount": 3
     },
     {
       "id": "org-anthropic",
       "type": "organization",
       "title": "Anthropic",
       "summary": "Anthropic - AI research and development.",
-      "connectionCount": 4
+      "connectionCount": 3
     },
     {
-      "id": "org-nvidia",
+      "id": "org-apple",
       "type": "organization",
-      "title": "NVIDIA",
-      "summary": "NVIDIA - AI research and development.",
-      "connectionCount": 2
-    },
-    {
-      "id": "org-openai",
-      "type": "organization",
-      "title": "OpenAI",
-      "summary": "OpenAI - AI research and development.",
+      "title": "Apple",
+      "summary": "Apple - AI research and development.",
       "connectionCount": 1
+    },
+    {
+      "id": "model-llama",
+      "type": "model",
+      "title": "Llama",
+      "summary": "Llama AI model.",
+      "connectionCount": 2
     },
     {
       "id": "model-gemini",
@@ -903,6 +1074,13 @@
       "connectionCount": 17
     },
     {
+      "id": "model-claude-3",
+      "type": "model",
+      "title": "Claude 3",
+      "summary": "Claude 3 AI model.",
+      "connectionCount": 2
+    },
+    {
       "id": "model-chatgpt",
       "type": "model",
       "title": "ChatGPT",
@@ -910,14 +1088,304 @@
       "connectionCount": 3
     },
     {
-      "id": "model-claude-3",
+      "id": "model-grok",
       "type": "model",
-      "title": "Claude 3",
-      "summary": "Claude 3 AI model.",
+      "title": "Grok",
+      "summary": "Grok AI model.",
       "connectionCount": 1
     }
   ],
   "edges": [
+    {
+      "source": "article-23c1d760",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-23c1d760",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-23c1d760",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-23c1d760",
+      "target": "model-llama",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-34d92599",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-34d92599",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-ai-safety",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-model-efficiency",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-prompt-engineering",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-e0ddecdb",
+      "target": "topic-fine-tuning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-608f50a8",
+      "target": "topic-ai-reasoning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-897f8260",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-897f8260",
+      "target": "topic-prompt-engineering",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-897f8260",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-f6da0a23",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-f6da0a23",
+      "target": "topic-ai-reasoning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-f6da0a23",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-8964e7d5",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-8964e7d5",
+      "target": "topic-prompt-engineering",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-8964e7d5",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b0ab9b34",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b0ab9b34",
+      "target": "topic-diffusion-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b0ab9b34",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b0ab9b34",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b0ab9b34",
+      "target": "org-aws",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-0f7deefd",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-0f7deefd",
+      "target": "topic-ai-reasoning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-0f7deefd",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-6c460270",
+      "target": "topic-ai-reasoning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-6c460270",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-576e86b9",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-576e86b9",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-2a7935bb",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-2a7935bb",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-186bcac3",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-186bcac3",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-186bcac3",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1bc3c1fb",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1bc3c1fb",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1bc3c1fb",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-3dda7982",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-3dda7982",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-3dda7982",
+      "target": "topic-ai-safety",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b12f1598",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b12f1598",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1d20745a",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1d20745a",
+      "target": "topic-ai-reasoning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-1d20745a",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-87e6a14b",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-87e6a14b",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-87e6a14b",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-6880aaba",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-6880aaba",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-6880aaba",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-307898f1",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-307898f1",
+      "target": "topic-nlp",
+      "relationship": "COVERS"
+    },
     {
       "source": "article-0309ae10",
       "target": "topic-prompt-engineering",
@@ -944,11 +1412,6 @@
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-68f78e44",
-      "target": "org-google",
-      "relationship": "MENTIONS"
-    },
-    {
       "source": "article-0c400399",
       "target": "topic-ai-agents",
       "relationship": "COVERS"
@@ -956,36 +1419,6 @@
     {
       "source": "article-0c400399",
       "target": "topic-prompt-engineering",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-bd02d047",
-      "target": "topic-ai-reasoning",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-bd02d047",
-      "target": "topic-ai-agents",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-bd02d047",
-      "target": "topic-fine-tuning",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-ee648e07",
-      "target": "topic-large-language-models",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-ee648e07",
-      "target": "topic-computer-vision",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-ee648e07",
-      "target": "topic-nlp",
       "relationship": "COVERS"
     },
     {
@@ -1034,98 +1467,113 @@
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-b1ff6b11",
-      "target": "org-nvidia",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-e992b5d5",
+      "source": "article-97c7bf94",
       "target": "topic-ai-agents",
       "relationship": "COVERS"
     },
     {
-      "source": "article-b0828ff7",
-      "target": "topic-reinforcement-learning",
+      "source": "article-e7def7ab",
+      "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-abc1fe67",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-fd2d4638",
-      "target": "topic-reinforcement-learning",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-fd53a867",
+      "source": "article-e7def7ab",
       "target": "topic-ai-agents",
       "relationship": "COVERS"
     },
     {
-      "source": "article-df4b07de",
-      "target": "org-nvidia",
+      "source": "article-94df3d89",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-b1416196",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-04f45af0",
+      "target": "topic-reinforcement-learning",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-7f7e4595",
+      "target": "model-llama",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-e58803fa",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-3727281b",
+      "source": "article-2b562966",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-4fb9941d",
+      "source": "article-2b562966",
+      "target": "topic-rag",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-ad8a52de",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-6caed060",
+      "source": "article-ad8a52de",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-2b6ee65b",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-d509c79c",
+      "source": "article-21f43a96",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-fdbec64c",
+      "source": "article-455f866e",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-2f8c2a79",
+      "source": "article-44d651c1",
       "target": "topic-large-language-models",
       "relationship": "COVERS"
     },
     {
-      "source": "article-bbab51d9",
-      "target": "org-openai",
-      "relationship": "MENTIONS"
+      "source": "article-4a91a0df",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
     },
     {
-      "source": "article-bbab51d9",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
+      "source": "article-9f6b6b84",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
     },
     {
-      "source": "article-ae71b3a5",
-      "target": "model-chatgpt",
-      "relationship": "MENTIONS"
+      "source": "article-9f6b6b84",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
     },
     {
-      "source": "article-ae71b3a5",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
+      "source": "article-fe479ac1",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
     },
     {
-      "source": "article-ae71b3a5",
-      "target": "model-gemini",
+      "source": "article-7568ba85",
+      "target": "topic-large-language-models",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-7568ba85",
+      "target": "topic-ai-agents",
+      "relationship": "COVERS"
+    },
+    {
+      "source": "article-3d3bbfa4",
+      "target": "org-apple",
       "relationship": "MENTIONS"
     },
     {
@@ -1144,29 +1592,14 @@
       "relationship": "COVERS"
     },
     {
-      "source": "article-720f88b7",
-      "target": "topic-reinforcement-learning",
+      "source": "article-0c1cb945",
+      "target": "topic-computer-vision",
       "relationship": "COVERS"
     },
     {
-      "source": "article-720f88b7",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-e60624d5",
-      "target": "topic-ai-agents",
+      "source": "article-c490cd0a",
+      "target": "topic-ai-reasoning",
       "relationship": "COVERS"
-    },
-    {
-      "source": "article-819005e3",
-      "target": "model-claude",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-210193ec",
-      "target": "org-anthropic",
-      "relationship": "MENTIONS"
     },
     {
       "source": "article-40f9635e",
@@ -1179,44 +1612,109 @@
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-0934072a",
+      "source": "article-b8c23e16",
       "target": "model-claude",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-d528eb02",
-      "target": "model-claude",
+      "source": "article-b8c23e16",
+      "target": "model-claude-3",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-94432753",
-      "target": "topic-ai-reasoning",
-      "relationship": "COVERS"
-    },
-    {
-      "source": "article-94432753",
+      "source": "article-77518bf5",
       "target": "org-anthropic",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-94432753",
+      "source": "article-77518bf5",
       "target": "model-claude",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-6d49934e",
+      "source": "article-1b3dd990",
       "target": "model-claude",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-06fb4e77",
+      "source": "article-745162cc",
       "target": "model-claude",
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-8e8dbc90",
+      "source": "article-58fd89de",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-d724dda1",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-fd2a77a1",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-e9a1265d",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-ee4e30d6",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-2436e85c",
+      "target": "model-chatgpt",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-2436e85c",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-2436e85c",
+      "target": "model-gemini",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-2436e85c",
+      "target": "model-grok",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-f41ea392",
+      "target": "model-gemini",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-a007d135",
       "target": "topic-prompt-engineering",
       "relationship": "COVERS"
+    },
+    {
+      "source": "article-a007d135",
+      "target": "model-gemini",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-ae71b3a5",
+      "target": "model-chatgpt",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-ae71b3a5",
+      "target": "model-claude",
+      "relationship": "MENTIONS"
+    },
+    {
+      "source": "article-ae71b3a5",
+      "target": "model-gemini",
+      "relationship": "MENTIONS"
     },
     {
       "source": "article-46535d4e",
@@ -1289,26 +1787,6 @@
       "relationship": "MENTIONS"
     },
     {
-      "source": "article-0f34b212",
-      "target": "model-chatgpt",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-0f34b212",
-      "target": "model-gemini",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-2c8b1622",
-      "target": "model-gemini",
-      "relationship": "MENTIONS"
-    },
-    {
-      "source": "article-a0f842c2",
-      "target": "model-gemini",
-      "relationship": "MENTIONS"
-    },
-    {
       "source": "topic-large-language-models",
       "target": "topic-ai-reasoning",
       "relationship": "RELATED_TO"
@@ -1316,6 +1794,11 @@
     {
       "source": "topic-large-language-models",
       "target": "topic-ai-agents",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "topic-large-language-models",
+      "target": "topic-rag",
       "relationship": "RELATED_TO"
     },
     {
